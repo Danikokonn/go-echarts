@@ -209,6 +209,8 @@ type GraphLink struct {
 
 	// LineStyle settings in this series data.
 	LineStyle *LineStyle `json:"lineStyle,omitempty"`
+
+	Extra map[string]any `json:"extra,omitempty"`
 }
 
 // GraphCategory represents a category for data nodes.
@@ -220,12 +222,6 @@ type GraphCategory struct {
 	// Name of category, which is used to correspond with legend and the content of tooltip.
 	Name string `json:"name"`
 
-	// The style of this node.
-	ItemStyle *ItemStyle `json:"itemStyle,omitempty"`
-
-	// The label style of node in this category.
-	Label *Label `json:"label,omitempty"`
-
 	// Symbol of node of this category.
 	// Icon types provided by ECharts includes
 	// 'circle', 'rect', 'roundRect', 'triangle', 'diamond', 'pin', 'arrow', 'none'
@@ -235,6 +231,12 @@ type GraphCategory struct {
 	// node of this category symbol size. It can be set to single numbers like 10,
 	// or use an array to represent width and height. For example, [20, 10] means symbol width is 20, and height is10.
 	SymbolSize interface{} `json:"symbolSize,omitempty"`
+
+	// The style of this node.
+	ItemStyle *ItemStyle `json:"itemStyle,omitempty"`
+
+	// The label style of node in this category.
+	Label *Label `json:"label,omitempty"`
 }
 
 // HeatMapChart is the option set for a heatmap chart.
