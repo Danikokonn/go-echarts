@@ -190,6 +190,8 @@ type GraphNode struct {
 
 	// The tooltip of this node.
 	Tooltip *Tooltip `json:"tooltip,omitempty"`
+
+	Extra map[string]any `json:"extra,omitempty"`
 }
 
 // GraphLink represents relationship between two data nodes.
